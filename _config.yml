@@ -1,0 +1,6 @@
+# Cloudflare Web Analytics 站点 token（公开的站点 token，会写入页面 HTML，不是密钥）。
+# 获取方式：Cloudflare 控制台 → Web Analytics → 添加站点（手动输入主机名 nobugpal.github.io）
+#          → 复制 JS 片段里的 token，填到下面。
+# 留空则不输出统计脚本。填好后所有页面都会自动加载 Cloudflare beacon，在 Web Analytics 的
+# Top Pages 里按页面路径看访问排行。
+cloudflare_analytics: ""
