@@ -272,13 +272,12 @@ A: 可以手动创建不同语言版本的页面。
 
 ## 📊 访问统计 / 访问排行
 
-本站用主题内置的 **Cloudflare Web Analytics**（免费、无 cookie、不需要改 DNS）：
+本站用主题内置的 **Cloudflare Web Analytics**（免费、无 cookie、不需要改 DNS），已配置，token 来自 Cloudflare Web Analytics 站点 `nobugpal.github.io`（填在 `_config.yml` 的 `cloudflare_analytics` 字段）。
 
-1. 登录 Cloudflare 控制台 → **Web Analytics** → 添加站点，手动输入主机名 `nobugpal.github.io`。
-2. 复制 JS 片段里的 token，填进 `_config.yml` 的 `cloudflare_analytics` 字段（留空则不输出统计脚本）。
-3. 推送后，所有页面都会加载 Cloudflare beacon；在 Web Analytics 的 **Top Pages / 页面列表** 里按浏览量排序，就能看到哪篇文章访问多。
+推送后，所有页面都会加载 Cloudflare beacon；在 Cloudflare 控制台的 Web Analytics → **Top Pages / 页面列表** 里按浏览量排序，就能看到哪篇文章访问多。
    - 数据只从脚本上线后开始累计，之前的访问量不会补录。
    - token 是公开的站点 token，会出现在页面 HTML 里，不是密钥。
+   - 如需更换站点/token：在 Cloudflare 控制台 → **Web Analytics** → 添加站点，手动输入主机名 `nobugpal.github.io`，把 JS 片段里的 token 填进 `_config.yml` 的 `cloudflare_analytics`（留空则不输出统计脚本）。
 
 如果没有 Cloudflare 账号，也可以改用主题同样支持的 Google Analytics 4：在 `_config.yml` 填 `gtag` 即可。
 
